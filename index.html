@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaX Pro</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <h2>NovaX</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <h1>Build Your Business 🚀</h1>
+  <p>Modern Landing Page for Startups</p>
+  <a href="#pricing" class="btn">Get Started</a>
+</header>
+
+<!-- FEATURES -->
+<section id="features">
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card">⚡ Fast Performance</div>
+    <div class="card">🎨 Clean Design</div>
+    <div class="card">📱 Responsive</div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <h2>What Clients Say</h2>
+  <div class="grid">
+    <div class="card">"Amazing template!" ⭐⭐⭐⭐⭐</div>
+    <div class="card">"Very easy to edit" ⭐⭐⭐⭐⭐</div>
+    <div class="card">"Helped my business grow" ⭐⭐⭐⭐⭐</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="price-card">
+      <h3>Basic</h3>
+      <p>$19</p>
+    </div>
+    <div class="price-card highlight">
+      <h3>Pro</h3>
+      <p>$29</p>
+    </div>
+    <div class="price-card">
+      <h3>Premium</h3>
+      <p>$49</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 NovaX</p>
+</footer>
+
+<script src="script.js">
+    // Animation
+const cards = document.querySelectorAll(".card, .price-card");
+
+window.addEventListener("scroll", () => {
+  cards.forEach(card => {
+    let top = card.getBoundingClientRect().top;
+    if(top < window.innerHeight - 50){
+      card.style.opacity = 1;
+      card.style.transform = "translateY(0)";
+    }
+  });
+});
+
+cards.forEach(card=>{
+  card.style.opacity = 0;
+  card.style.transform = "translateY(50px)";
+  card.style.transition = "0.5s";
+});
+</script>
+</body>
+</html>
